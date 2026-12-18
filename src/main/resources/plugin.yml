@@ -1,0 +1,24 @@
+name: RPGuild
+version: 1.0.0
+main: ua.rpkingdom.guild.GuildPlugin
+api-version: "1.20"
+softdepend: [Citizens]
+commands:
+  guildboard:
+    description: Дошка завдань (адмін)
+    usage: /guildboard <set|remove>
+    permission: rpguild.admin
+  gadmin:
+    description: Адмін-команди гільдії
+    usage: /gadmin <npc|rotate|check|fix|clear|reset|setxp|reload>
+    permission: rpguild.admin
+  guildnpc:
+    description: Діалог з трактирником (для Citizens та кнопок у чаті)
+    usage: /guildnpc [дія]
+  guildyes:
+    description: Прийняти запрошення в групу
+  guildno:
+    description: Відмовитись від запрошення в групу
+permissions:
+  rpguild.admin:
+    default: op
